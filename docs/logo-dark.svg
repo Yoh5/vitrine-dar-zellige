@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 539 170" width="539" height="170" role="img" aria-label="vitrine-dar-zellige">
+  <title>vitrine-dar-zellige</title>
+  <rect x="8" y="8" width="154" height="154" rx="3" fill="none" stroke="#f2f2ee" stroke-width="2"/>
+  <rect x="16" y="16" width="138" height="138" rx="2" fill="none" stroke="#5eead4" stroke-width="1.5"/>
+  <g transform="translate(25.8 19.9) scale(0.74)"><rect x="22" y="30" width="116" height="116" rx="6" fill="#f2f2ee"/>
+  <path d="M80 44 l12 22 l24 -6 l-6 24 l22 12 l-22 12 l6 24 l-24 -6 l-12 22 l-12 -22 l-24 6 l6 -24 l-22 -12 l22 -12 l-6 -24 l24 6 z" fill="#5eead4"/>
+  <circle cx="80" cy="88" r="12" fill="#f2f2ee"/></g>
+  <text x="192.0" y="94.0" font-family="Georgia, 'Times New Roman', serif" font-size="56" font-weight="700" fill="#f2f2ee" textLength="316.7" lengthAdjust="spacingAndGlyphs">Dar Zellige</text>
+  <rect x="194" y="110" width="64" height="3" fill="#5eead4"/>
+  <text x="194.0" y="146.0" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="400" fill="#f2f2ee" letter-spacing="8" textLength="206.4" lengthAdjust="spacingAndGlyphs">RESTAURANT</text>
+</svg>

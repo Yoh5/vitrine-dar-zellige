@@ -1,4 +1,22 @@
-# Dar Zellige — site vitrine de restaurant (démonstration)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/logo-dark.svg">
+    <img alt="vitrine-dar-zellige" src="docs/logo-light.svg" width="520">
+  </picture>
+</p>
+
+<p align="center"><b>Site vitrine de restaurant, trilingue FR/EN/AR (RTL), réservation par WhatsApp, sans dépendance.</b></p>
+
+<p align="center">
+  <a href="https://dar-zellige-demo.netlify.app"><img alt="démo: en ligne" src="https://img.shields.io/badge/d%C3%A9mo-en%20ligne-0f766e?style=for-the-badge&labelColor=1f2328"></a>
+  <img alt="langues: FR · EN · AR" src="https://img.shields.io/badge/langues-FR%20%C2%B7%20EN%20%C2%B7%20AR-3a4048?style=for-the-badge&labelColor=1f2328">
+</p>
+
+<p align="center">
+  <a href="#lancer">Lancer</a> •
+  <a href="#adapter-à-un-vrai-client">Adapter à un vrai client</a> •
+  <a href="#choix-de-conception">Choix de conception</a>
+</p>
 
 Premier site vitrine du portfolio freelance. **Établissement fictif** : adresse,
 téléphone et carte sont des exemples, et le pied de page le dit.
